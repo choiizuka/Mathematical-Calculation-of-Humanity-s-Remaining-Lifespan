@@ -1,3 +1,5 @@
+[← Back to Reports|レポート一覧に戻る](https://github.com/choiizuka/reports-index)
+
 # Mathematical-Calculation-of-Humanity-s-Remaining-Lifespan
 Mathematical Calculation of Humanity’s Remaining Lifespan : 人類は後何年生き残ることができるのか
 
